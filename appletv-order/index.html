@@ -1,43 +1,102 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="obsidian-theme">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apple TV+ - Coming Soon</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <style>
-        body { margin: 0; background: #000; color: #f5f5f7; font-family: 'Inter', sans-serif; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-        
-        .logo-area { font-size: 3.5rem; margin-bottom: 20px; }
-        .logo-area i { margin-right: 10px; }
-        
-        h1 { font-size: 2.5rem; font-weight: 600; margin: 0 0 15px; letter-spacing: -0.5px; }
-        p { color: #86868b; font-size: 1.2rem; margin-bottom: 50px; font-weight: 300; }
-        
-        .btn {
-            text-decoration: none; color: #1d1d1f; background: #fff;
-            padding: 12px 24px; border-radius: 50px; font-weight: 500; font-size: 1rem;
-            transition: 0.3s; display: inline-flex; align-items: center; gap: 8px;
-        }
-        .btn:hover { transform: scale(1.02); background: #f5f5f7; }
-        
-        /* Subtle Breathe Animation */
-        .logo-area { animation: breathe 4s ease-in-out infinite; }
-        @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Apple TV | AccessUG</title>
+  <meta name="description" content="Get Apple TV for 1 year from AccessUG. Apple Original films and series in the Apple TV app on supported devices.">
+  <link rel="icon" href="../IMAGES/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../website-order/style.css">
 </head>
 <body>
-    <div class="container" style="text-align: center;">
-        <div class="logo-area">
-            <i class="fab fa-apple"></i> <span>tv+</span>
+  <header class="order-nav">
+    <a class="brand" href="../" aria-label="AccessUG home">
+      <img src="../IMAGES/logo.png" alt="">
+      <span>ACCESS<b>UG</b></span>
+    </a>
+    <a class="back-link" href="../#vault"><i class="fas fa-arrow-left" aria-hidden="true"></i> All services</a>
+  </header>
+
+  <main>
+    <section class="order-hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> AccessUG Streaming</p>
+        <h1>Apple Originals, all year.</h1>
+        <p>Watch Apple Original films and series in the Apple TV app on supported devices.</p>
+        <div class="price-lockup"><small>1 year</small><strong>US$99</strong><span><s>US$198</s> · We confirm the local amount on WhatsApp</span></div>
+      </div>
+      <div class="package-list" aria-label="Apple TV includes">
+        <p>What you get</p>
+        <ul>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Apple Original films and series</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Watch in the Apple TV app on supported devices</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> We check availability before you pay</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Help on WhatsApp</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="order-area">
+      <div class="form-intro">
+        <p class="eyebrow"><span></span> Start your request</p>
+        <h2>Tell us how you will watch.</h2>
+        <p>Complete the short form. We check availability for your device and Apple Account region before you pay.</p>
+      </div>
+
+      <form class="form-card" data-order-form data-product="appletv" data-prefix="AUG-ATV" data-pipeline-status="new_appletv_request" data-detail-fields="device,apple_region">
+        <div class="form-progress" aria-label="Form progress"><span class="active"></span><span></span><span></span></div>
+        <div class="form-steps">
+          <section class="form-step active">
+            <p class="step-label">Step 1 of 3</p>
+            <h2>Confirm your plan.</h2>
+            <div class="choice-grid">
+              <label class="choice">
+                <input type="radio" name="package" value="Apple TV · 1 year" data-price="99" data-currency="USD" required checked>
+                <span class="choice-check"><i class="fas fa-check" aria-hidden="true"></i></span>
+                <strong>Apple TV · 1 year</strong>
+                <span>Apple TV for 1 year in the Apple TV app.</span>
+                <span class="choice-price">US$99</span>
+              </label>
+            </div>
+            <div class="form-actions"><button class="button primary" type="button" data-next>Continue <i class="fas fa-arrow-right" aria-hidden="true"></i></button></div>
+          </section>
+
+          <section class="form-step">
+            <p class="step-label">Step 2 of 3</p>
+            <h2>Your details and device.</h2>
+            <div class="field-grid">
+              <div class="field"><label for="appletv-name">Your full name</label><input id="appletv-name" name="name" autocomplete="name" required></div>
+              <div class="field"><label for="appletv-whatsapp">WhatsApp number</label><input id="appletv-whatsapp" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="+256 700 000 000" required></div>
+              <div class="field"><label for="appletv-market">Paying from</label><select id="appletv-market" name="market" required><option value="">Select one</option><option>Uganda</option><option>South Sudan</option><option>Other</option></select></div>
+              <div class="field"><label for="appletv-device">Device you will watch on</label><input id="appletv-device" name="device" data-label="Device you will watch on" placeholder="e.g. iPhone, Smart TV, Apple TV box" required></div>
+              <div class="field"><label for="appletv-region">Country or region of your Apple Account</label><input id="appletv-region" name="apple_region" data-label="Country or region of your Apple Account" placeholder="e.g. Uganda" required></div>
+            </div>
+            <div class="form-actions split"><button class="button secondary" type="button" data-back>Back</button><button class="button primary" type="button" data-next>Review request <i class="fas fa-arrow-right" aria-hidden="true"></i></button></div>
+          </section>
+
+          <section class="form-step">
+            <p class="step-label">Step 3 of 3</p>
+            <h2>Review and continue.</h2>
+            <div class="order-summary">
+              <div><span>Plan</span><strong data-summary="package">Not selected</strong></div>
+              <div class="total"><span>Price</span><strong data-summary="price">Not selected</strong></div>
+              <p>We check availability for your device and Apple Account region, then confirm the local amount on WhatsApp.</p>
+            </div>
+            <label class="consent"><input type="checkbox" required><span>I confirm that these details are correct.</span></label>
+            <div class="form-actions split"><button class="button secondary" type="button" data-back>Back</button><button class="button whatsapp" type="submit">Continue on WhatsApp <i class="fab fa-whatsapp" aria-hidden="true"></i></button></div>
+          </section>
         </div>
-        <h1>Coming Soon</h1>
-        <p>The future of cinema is loading.</p>
-        
-        <a href="../index.html#services" class="btn">
-            Explore Other Services
-        </a>
-    </div>
+        <div class="form-success"><h3>Your Apple TV request is ready.</h3><p>Reference: <strong data-order-reference></strong>. WhatsApp is opening with your request details.</p></div>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="../"><img src="../IMAGES/logo.png" alt=""><span>ACCESS<b>UG</b></span></a><p>Connect First. Pay After.</p></footer>
+  <script src="../assets/js/order-config.js"></script>
+  <script src="../assets/js/order-core.js"></script>
 </body>
 </html>

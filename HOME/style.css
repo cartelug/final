@@ -160,6 +160,8 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
 .card-tiktok { --brand-color: #00f2fe; --brand-color-rgb: 0, 242, 254; }
 .card-ig { --brand-color: #E1306C; --brand-color-rgb: 225, 48, 108; }
 .card-canva { --brand-color: #00C4CC; --brand-color-rgb: 0, 196, 204; }
+.card-capcut { --brand-color: #F5F5F7; --brand-color-rgb: 245, 245, 247; }
+.card-appletv { --brand-color: #E8E8ED; --brand-color-rgb: 232, 232, 237; }
 .card-apple { --brand-color: #FA243C; --brand-color-rgb: 250, 36, 60; }
 .card-youtube { --brand-color: #FF0000; --brand-color-rgb: 255, 0, 0; }
 .card-facebook { --brand-color: #1877F2; --brand-color-rgb: 24, 119, 242; }

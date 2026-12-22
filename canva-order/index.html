@@ -1,48 +1,102 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="obsidian-theme">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Canva Pro - Coming Soon</title>
-    <link rel="icon" href="../IMAGES/logo.png" type="image/png">
-    
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <style>
-        body { margin: 0; background: #0e0e1a; color: #fff; font-family: 'Outfit', sans-serif; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; }
-        .liquid-bg {
-            position: absolute; inset: 0; 
-            background: radial-gradient(circle at 50% 50%, #7D2AE8, #00C4CC, #0e0e1a);
-            background-size: 200% 200%;
-            animation: flow 10s ease infinite; opacity: 0.3; z-index: -1;
-        }
-        .container { text-align: center; position: relative; z-index: 2; padding: 20px; }
-        .brand-text {
-            font-size: 4rem; font-weight: 900; 
-            background: linear-gradient(90deg, #00C4CC, #7D2AE8);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-            margin-bottom: 10px;
-        }
-        h2 { font-size: 1.5rem; font-weight: 400; margin: 0 0 40px; color: #ccc; }
-        .btn {
-            text-decoration: none; color: #fff; background: rgba(255,255,255,0.1);
-            border: 1px solid rgba(255,255,255,0.2);
-            padding: 16px 35px; border-radius: 12px; font-weight: 700;
-            display: inline-flex; align-items: center; gap: 10px;
-            backdrop-filter: blur(10px); transition: 0.3s;
-        }
-        .btn:hover { background: #fff; color: #7D2AE8; box-shadow: 0 10px 30px rgba(125, 42, 232, 0.3); }
-        @keyframes flow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Canva Pro | AccessUG</title>
+  <meta name="description" content="Get Canva Pro for 1 year on your own Canva account from AccessUG. Pro templates, design elements, Background Remover and Brand Kit.">
+  <link rel="icon" href="../IMAGES/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../website-order/style.css">
 </head>
 <body>
-    <div class="liquid-bg"></div>
-    <div class="container">
-        <div class="brand-text">Canva Pro</div>
-        <h2>Coming soon...</h2>
-        <a href="../index.html#services" class="btn">
-            Explore Other Services <i class="fas fa-palette"></i>
-        </a>
-    </div>
+  <header class="order-nav">
+    <a class="brand" href="../" aria-label="AccessUG home">
+      <img src="../IMAGES/logo.png" alt="">
+      <span>ACCESS<b>UG</b></span>
+    </a>
+    <a class="back-link" href="../#vault"><i class="fas fa-arrow-left" aria-hidden="true"></i> All services</a>
+  </header>
+
+  <main>
+    <section class="order-hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> AccessUG Pro Tools</p>
+        <h1>Canva Pro on your own account.</h1>
+        <p>Unlock Pro templates and design elements, Background Remover and Brand Kit on the Canva account you already use.</p>
+        <div class="price-lockup"><small>1 year</small><strong>US$100</strong><span><s>US$200</s> · We confirm the local amount on WhatsApp</span></div>
+      </div>
+      <div class="package-list" aria-label="Canva Pro includes">
+        <p>What you get</p>
+        <ul>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Pro templates and design elements</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Background Remover</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Brand Kit</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Works on your own Canva account</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Help on WhatsApp</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="order-area">
+      <div class="form-intro">
+        <p class="eyebrow"><span></span> Start your request</p>
+        <h2>Tell us which Canva account to upgrade.</h2>
+        <p>Complete the short form. We confirm your account and the payment details with you on WhatsApp.</p>
+      </div>
+
+      <form class="form-card" data-order-form data-product="canva" data-prefix="AUG-CVA" data-pipeline-status="new_canva_request" data-detail-fields="canva_email">
+        <div class="form-progress" aria-label="Form progress"><span class="active"></span><span></span><span></span></div>
+        <div class="form-steps">
+          <section class="form-step active">
+            <p class="step-label">Step 1 of 3</p>
+            <h2>Confirm your plan.</h2>
+            <div class="choice-grid">
+              <label class="choice">
+                <input type="radio" name="package" value="Canva Pro · 1 year" data-price="100" data-currency="USD" required checked>
+                <span class="choice-check"><i class="fas fa-check" aria-hidden="true"></i></span>
+                <strong>Canva Pro · 1 year</strong>
+                <span>Canva Pro on the Canva account you already use.</span>
+                <span class="choice-price">US$100</span>
+              </label>
+            </div>
+            <div class="form-actions"><button class="button primary" type="button" data-next>Continue <i class="fas fa-arrow-right" aria-hidden="true"></i></button></div>
+          </section>
+
+          <section class="form-step">
+            <p class="step-label">Step 2 of 3</p>
+            <h2>Your details and Canva account.</h2>
+            <div class="field-grid">
+              <div class="field"><label for="canva-name">Your full name</label><input id="canva-name" name="name" autocomplete="name" required></div>
+              <div class="field"><label for="canva-whatsapp">WhatsApp number</label><input id="canva-whatsapp" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="+256 700 000 000" required></div>
+              <div class="field"><label for="canva-market">Paying from</label><select id="canva-market" name="market" required><option value="">Select one</option><option>Uganda</option><option>South Sudan</option><option>Other</option></select></div>
+              <div class="field full"><label for="canva-email">Email you use for Canva</label><input id="canva-email" name="canva_email" data-label="Email you use for Canva" placeholder="you@example.com" type="email" autocomplete="email" required></div>
+            </div>
+            <div class="form-actions split"><button class="button secondary" type="button" data-back>Back</button><button class="button primary" type="button" data-next>Review request <i class="fas fa-arrow-right" aria-hidden="true"></i></button></div>
+          </section>
+
+          <section class="form-step">
+            <p class="step-label">Step 3 of 3</p>
+            <h2>Review and continue.</h2>
+            <div class="order-summary">
+              <div><span>Plan</span><strong data-summary="package">Not selected</strong></div>
+              <div class="total"><span>Price</span><strong data-summary="price">Not selected</strong></div>
+              <p>We confirm your Canva account and the local amount on WhatsApp before you pay.</p>
+            </div>
+            <label class="consent"><input type="checkbox" required><span>I confirm that these details are correct.</span></label>
+            <div class="form-actions split"><button class="button secondary" type="button" data-back>Back</button><button class="button whatsapp" type="submit">Continue on WhatsApp <i class="fab fa-whatsapp" aria-hidden="true"></i></button></div>
+          </section>
+        </div>
+        <div class="form-success"><h3>Your Canva Pro request is ready.</h3><p>Reference: <strong data-order-reference></strong>. WhatsApp is opening with your request details.</p></div>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="../"><img src="../IMAGES/logo.png" alt=""><span>ACCESS<b>UG</b></span></a><p>Connect First. Pay After.</p></footer>
+  <script src="../assets/js/order-config.js"></script>
+  <script src="../assets/js/order-core.js"></script>
 </body>
 </html>
